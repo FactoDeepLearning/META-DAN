@@ -1,0 +1,21 @@
+torch, licensed under a BSD-3 licence; 
+torchvision, licensed under the BSD licence;
+datasets, licensed under the Apache 2.0 licence; 
+tokenizers, licensed under the Apache licence; 
+sentencepiece, licensed under the Apache licence; 
+timm, licensed under the Apache 2.0 licence; 
+pyyaml, licensed under the MIT licence; 
+pillow, licensed under the MIT-CMU licence; 
+numpy, licensed under the BSD licence; 
+scipy, licensed under the BSD licence; 
+matplotlib, licensed under the Python Software Foundation licence; 
+tensorboard, licensed under the Apache 2.0 licence; 
+tqdm, licensed under the MIT, MPL 2.0 licence; 
+editdistance, licensed under the MIT licence; 
+Lxml, licensed under the BSD-3 licence; 
+Opencv-python, licensed under the Apache 2.0 licence; 
+Zipfile_deflate64, licensed under the Apache 2.0 licence; 
+wget, licensed under the public domain; 
+Python-bidi, licensed under the LGPL licence; 
+ConvNext V2 Source Code, licensed under the MIT licence; 
+DAN, licensed by Université de Rouen Normandie and INSA Rouen
