@@ -1,7 +1,5 @@
 # Meta-DAN: towards an efficient prediction strategy for page-level handwritten text recognition
 
-**<span style="color: #A6351B;">Warning: this project is under a research/academic usage only license, preventing any usage for commercial purposes without permission.</span>**
-
 This repository is the official pytorch implementation of the paper:  
 Denis Coquenet, "Meta-DAN: towards an efficient prediction strategy for page-level handwritten text recognition", Pattern Recognition, 2026.
 
@@ -214,6 +212,9 @@ Here is a non exhaustive list of useful command-line arguments you may use to cu
 |--tokenizer-source|str|Text on which to train tokenizer: "dataset" or "wiki-XX" (wiki-fr,wiki-en,...)|
 |--tok-num-tokens|int|Size of vocabulary|
 
+# Dependencies and third-party resources
+This project depends on Python packages installed via pip (see setup.py), each under its own license: PyTorch, torchvision, NumPy, SciPy, lxml (BSD); datasets, tokenizers, sentencepiece, timm, TensorBoard, opencv-python, zipfile_deflate64, pytesseract (Apache 2.0); PyYAML, editdistance, fontTools (MIT); Pillow (MIT-CMU); Matplotlib (Matplotlib license); tqdm (MIT/MPL 2.0); python-bidi (LGPL); wget (public domain).
+Resources downloaded at runtime are not distributed with this repository: ConvNeXt-V2 ImageNet pre-trained weights, Meta (CC BY-NC 4.0), Wikipedia text via Hugging Face (CC BY-SA).
 
 # Citation
 To cite the paper:
@@ -234,10 +235,6 @@ To cite the repository, please refer to the CITATION.cff file.
 
 
 # License
-**This project is under a research/academic usage only license, preventing any usage for commercial purposes without permission.**  
+**This project is under a research/academic usage only license, preventing any usage for commercial purposes without permission (see LICENSE file).**  
 It is built upon the DAN source code from the following publication:  
 Coquenet, Denis and Chatelain, Clément and Paquet, Thierry. “DAN: a Segmentation-free Document Attention Network for Handwritten Document Recognition” 10.1109/TPAMI.2023.3235826, IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2023.
-
-If you are interested in using this work for commercial purposes, you must buy a license.
-
-More details will come soon.
