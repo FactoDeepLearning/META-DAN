@@ -28,7 +28,7 @@ conda create -n metadan python==3.10
 conda activate metadan
 
 git clone git@github.com:FactoDeepLearning/META-DAN.git
-cd dar
+cd META-DAN
 
 pip install -e .
 ```
